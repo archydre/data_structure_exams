@@ -1,4 +1,6 @@
-public class A2 {
+
+
+public class a2 {
 
     static int somaPares(int n){
         if(n == 1 || n == 0){
